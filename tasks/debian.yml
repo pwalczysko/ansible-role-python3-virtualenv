@@ -31,9 +31,9 @@
 #   args:
 #     creates: "/usr/local/bin/pip{{ python_version }}"
 
-- name: Install setuptools for Python
-  ansible.builtin.pip:
-    name:
-      - setuptools
-      - packaging
-    executable: "pip{{ python_version }}"
+# - name: Install setuptools for Python
+#   ansible.builtin.pip:
+#     name:
+#       - setuptools
+#       - packaging
+#     executable: "pip{{ python_version }}"
