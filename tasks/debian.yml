@@ -26,10 +26,10 @@
       - "python{{ python_version }}-venv"
     state: present
 
-- name: Install pip for Python  using ensurepip
-  ansible.builtin.command: "python{{ python_version }} -m ensurepip --upgrade"
-  args:
-    creates: "/usr/local/bin/pip{{ python_version }}"
+# - name: Install pip for Python  using ensurepip
+#   ansible.builtin.command: "python{{ python_version }} -m ensurepip --upgrade"
+#   args:
+#     creates: "/usr/local/bin/pip{{ python_version }}"
 
 - name: Install setuptools for Python
   ansible.builtin.pip:
