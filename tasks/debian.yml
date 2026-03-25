@@ -24,7 +24,7 @@
     name:
       - "python{{ python_version }}"
       - "python{{ python_version }}-venv"
-      - "python{{ python_version }}-pip"
+      # - "python{{ python_version }}-pip"
       - "python{{ python_version }}-setuptools"
     state: present
 
